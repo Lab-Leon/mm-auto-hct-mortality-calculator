@@ -1,0 +1,204 @@
+{
+  "features": [
+    "age",
+    "sex",
+    "race",
+    "kps",
+    "hct_ci",
+    "iss_stage",
+    "cytogenetic_risk",
+    "disease_status",
+    "myeloma_status",
+    "melphalan_or_conditioning"
+  ],
+  "numeric": {
+    "age": {
+      "median": 60.92402464065708,
+      "mean": 59.91498186273298,
+      "sd": 8.836003843676771,
+      "min": 20.17248459958932,
+      "max": 83.16769336071184
+    }
+  },
+  "categorical": {
+    "sex": {
+      "categories": [
+        "1",
+        "2",
+        "Missing/Unknown"
+      ],
+      "default": "1"
+    },
+    "race": {
+      "categories": [
+        "1.0",
+        "Missing/Unknown",
+        "2.0",
+        "88.0",
+        "3.0"
+      ],
+      "default": "1.0"
+    },
+    "kps": {
+      "categories": [
+        "1.0",
+        "2.0",
+        "Missing/Unknown"
+      ],
+      "default": "1.0"
+    },
+    "hct_ci": {
+      "categories": [
+        "0.0",
+        "1.0",
+        "Missing/Unknown",
+        "2.0",
+        "3.0",
+        "4.0",
+        "6.0",
+        "5.0"
+      ],
+      "default": "0.0"
+    },
+    "iss_stage": {
+      "categories": [
+        "1.0",
+        "2.0",
+        "Missing/Unknown"
+      ],
+      "default": "1.0"
+    },
+    "cytogenetic_risk": {
+      "categories": [
+        "3.0",
+        "0.0",
+        "1.0",
+        "7.0",
+        "4.0",
+        "5.0",
+        "Missing/Unknown",
+        "2.0"
+      ],
+      "default": "3.0"
+    },
+    "disease_status": {
+      "categories": [
+        "2.0",
+        "3.0",
+        "1.0",
+        "4.0",
+        "Missing/Unknown"
+      ],
+      "default": "2.0"
+    },
+    "myeloma_status": {
+      "categories": [
+        "Missing/Unknown",
+        "3.0",
+        "2.0",
+        "1.0",
+        "4.0",
+        "5.0"
+      ],
+      "default": "Missing/Unknown"
+    },
+    "melphalan_or_conditioning": {
+      "categories": [
+        "2.0",
+        "1.0",
+        "Missing/Unknown"
+      ],
+      "default": "2.0"
+    }
+  },
+  "columns": [
+    "__intercept__",
+    "age",
+    "sex=2",
+    "sex=Missing/Unknown",
+    "race=Missing/Unknown",
+    "race=2.0",
+    "race=88.0",
+    "race=3.0",
+    "kps=2.0",
+    "kps=Missing/Unknown",
+    "hct_ci=1.0",
+    "hct_ci=Missing/Unknown",
+    "hct_ci=2.0",
+    "hct_ci=3.0",
+    "hct_ci=4.0",
+    "hct_ci=6.0",
+    "hct_ci=5.0",
+    "iss_stage=2.0",
+    "iss_stage=Missing/Unknown",
+    "cytogenetic_risk=0.0",
+    "cytogenetic_risk=1.0",
+    "cytogenetic_risk=7.0",
+    "cytogenetic_risk=4.0",
+    "cytogenetic_risk=5.0",
+    "cytogenetic_risk=Missing/Unknown",
+    "cytogenetic_risk=2.0",
+    "disease_status=3.0",
+    "disease_status=1.0",
+    "disease_status=4.0",
+    "disease_status=Missing/Unknown",
+    "myeloma_status=3.0",
+    "myeloma_status=2.0",
+    "myeloma_status=1.0",
+    "myeloma_status=4.0",
+    "myeloma_status=5.0",
+    "melphalan_or_conditioning=1.0",
+    "melphalan_or_conditioning=Missing/Unknown"
+  ],
+  "coefficients": {
+    "__intercept__": -0.7792703029317962,
+    "age": 0.09702333063193144,
+    "sex=2": -0.07198901619777466,
+    "sex=Missing/Unknown": -1.1394055062668565e-13,
+    "race=Missing/Unknown": 0.11034817886899834,
+    "race=2.0": -0.17101179393111954,
+    "race=88.0": -0.8009715234938215,
+    "race=3.0": -0.7170783097906313,
+    "kps=2.0": 0.43027990485838763,
+    "kps=Missing/Unknown": 0.7719862876866791,
+    "hct_ci=1.0": 0.3061749647209065,
+    "hct_ci=Missing/Unknown": 0.15431468869848486,
+    "hct_ci=2.0": 0.4234944098211841,
+    "hct_ci=3.0": 0.3745268935383235,
+    "hct_ci=4.0": 0.5304538575890659,
+    "hct_ci=6.0": 0.6267503933630869,
+    "hct_ci=5.0": 0.4052693174626642,
+    "iss_stage=2.0": -0.5351725602459984,
+    "iss_stage=Missing/Unknown": -0.21663427569143356,
+    "cytogenetic_risk=0.0": 0.06488052669043934,
+    "cytogenetic_risk=1.0": 0.6948725657875751,
+    "cytogenetic_risk=7.0": 0.5508214956316172,
+    "cytogenetic_risk=4.0": 0.5007790445792867,
+    "cytogenetic_risk=5.0": 0.9208610873567014,
+    "cytogenetic_risk=Missing/Unknown": 0.3059798304992488,
+    "cytogenetic_risk=2.0": 1.2340159449489039,
+    "disease_status=3.0": 0.04377558622984858,
+    "disease_status=1.0": -0.31870721355342435,
+    "disease_status=4.0": 0.7388595540512686,
+    "disease_status=Missing/Unknown": 0.008522240928937504,
+    "myeloma_status=3.0": 0.23194488390330104,
+    "myeloma_status=2.0": -0.0748682592567092,
+    "myeloma_status=1.0": -0.8700368850359377,
+    "myeloma_status=4.0": -0.2936263848913492,
+    "myeloma_status=5.0": 1.2464336934733213,
+    "melphalan_or_conditioning=1.0": 0.18902221053294319,
+    "melphalan_or_conditioning=Missing/Unknown": 0.22725081469289038
+  },
+  "model_type": "ridge_surrogate_for_validated_stable_core_logistic_raw_score",
+  "surrogate_target": "v12 stable-core validated raw score logit",
+  "raw_score_warning": "Raw score is a surrogate of the validated stable-core model and requires local calibration before absolute-risk use.",
+  "dca_supported_threshold_interval": {
+    "lower": 0.022,
+    "upper": 0.183
+  },
+  "default_local_platt": {
+    "alpha": -3.30294122924884,
+    "gamma": 1.1389240538460779,
+    "source": "validation A+B split-sample demonstration; replace with site-specific calibration in deployment"
+  }
+}
